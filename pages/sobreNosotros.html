@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conocé la propuesta de Super Pizzas a la Piedra y nuestro estilo de pizza artesanal."
+    />
+    <meta
+      name="keywords"
+      content="Super Pizzas a la Piedra, pizza a la piedra, pizzas artesanales"
+    />
+    <meta name="author" content="Proyecto educativo" />
+    <title>Nuestra propuesta | Super Pizzas a la Piedra</title>
+    <link rel="icon" type="image/png" href="../img/logo-super-pizzas.png" />
+
+    <!-- FUENTES DE GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ICONOS DE FONT AWESOME -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- ARCHIVO CSS EXTERNO -->
+    <link rel="stylesheet" href="../css/styles.css" />
+  </head>
+  <body>
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header class="header">
+      <div class="header__logo-container">
+        <a href="../index.html" class="header__logo"><img src="../img/logo-super-pizzas.png" alt="Super Pizzas a la Piedra" /></a>
+      </div>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav class="nav" id="main-navigation" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li class="nav__item">
+            <a href="../index.html" class="nav__link">Inicio</a>
+          </li>
+          <li class="nav__item">
+            <a href="../index.html#menu" class="nav__link">Menú</a>
+          </li>
+          <li class="nav__item">
+            <a href="../index.html#resenas" class="nav__link">Reseñas</a>
+          </li>
+          <li class="nav__item">
+            <a href="sobreNosotros.html" class="nav__link active">Nosotros</a>
+          </li>
+          <li class="nav__item">
+            <a href="contacto.html" class="nav__link">Contacto</a>
+          </li>
+          <!-- ENLACE AL CARRITO CON CONTADOR DINÁMICO -->
+          <li class="nav__item">
+            <a
+              href="carrito.html"
+              class="nav__link nav__link--cart"
+              aria-label="Ir al carrito de compras"
+            >
+              <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+              Carrito
+              <span id="contador-carrito" class="carrito-contador">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-container">
+      <!-- SECCIÓN HISTORIA -->
+      <section class="historia">
+        <h1 class="section-title">Pasión por la pizza a la piedra</h1>
+        <p class="historia__texto">
+          En Super Pizzas a la Piedra celebramos la pizza de masa fina y base crocante.
+          Nuestra propuesta combina recetas clásicas, ingredientes sabrosos y
+          cocción a alta temperatura sobre piedra para lograr una textura
+          dorada y un centro lleno de sabor.
+        </p>
+        <div class="historia__grid">
+          <article class="card-info">
+            <i
+              class="fa-solid fa-fire card-info__icon"
+              aria-hidden="true"
+            ></i>
+            <h2>Cocción a la piedra</h2>
+            <p>
+              La piedra caliente ayuda a dorar la base y darle a cada porción su textura crocante.
+            </p>
+          </article>
+          <article class="card-info">
+            <i
+              class="fa-solid fa-wheat-awn card-info__icon"
+              aria-hidden="true"
+            ></i>
+            <h2>Masa fina</h2>
+            <p>
+              Una base liviana y dorada que deja que los ingredientes sean protagonistas.
+            </p>
+          </article>
+          <article class="card-info">
+            <i
+              class="fa-solid fa-truck-fast card-info__icon"
+              aria-hidden="true"
+            ></i>
+            <h2>Hechas para compartir</h2>
+            <p>
+              Clásicas o con combinaciones especiales: elegí la tuya y compartila recién salida del horno.
+            </p>
+          </article>
+          <article class="card-info">
+            <i class="fa-solid fa-seedling card-info__icon" aria-hidden="true"></i>
+            <h2>Ingredientes premium</h2>
+            <p>Tomate, queso y toppings elegidos para que cada combinación tenga su propio carácter.</p>
+          </article>
+          <article class="card-info">
+            <i class="fa-solid fa-utensils card-info__icon" aria-hidden="true"></i>
+            <h2>Preparadas al momento</h2>
+            <p>Armamos cada pizza para disfrutarla recién salida del horno y con la base crocante.</p>
+          </article>
+          <article class="card-info">
+            <i class="fa-solid fa-people-group card-info__icon" aria-hidden="true"></i>
+            <h2>Un clásico para cada gusto</h2>
+            <p>Desde las recetas tradicionales hasta nuestra especial de la casa, hay una combinación para elegir.</p>
+          </article>
+        </div>
+        <p class="creditos-imagenes">
+          Créditos de fotos del menú: Hawaiana, Janine (Wikimedia Commons,
+          <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>);
+          Cuatro Quesos, Shreya13jain (Wikimedia Commons,
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>).
+          <a href="https://commons.wikimedia.org/wiki/File:Pizza_with_pineapple.jpg" target="_blank" rel="noopener noreferrer">Fuente Hawaiana</a> ·
+          <a href="https://commons.wikimedia.org/wiki/File:Four_cheese_pizza.jpg" target="_blank" rel="noopener noreferrer">Fuente Cuatro Quesos</a>.
+        </p>
+      </section>
+    </main>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="footer">
+      <div class="footer__content">
+        <p>
+          <strong>Super Pizzas a la Piedra &copy; 2026</strong> - Todos los derechos
+          reservados.
+        </p>
+
+        <!-- CRÉDITO DE AUTOR -->
+        <p class="footer__author">Pizzas a la piedra · Hechas para compartir</p>
+      </div>
+    </footer>
+
+    <!-- ARCHIVOS JAVASCRIPT SEPARADOS POR RESPONSABILIDAD -->
+    <script src="../js/storage.js" defer></script>
+    <script src="../js/ui.js" defer></script>
+  </body>
+</html>

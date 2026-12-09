@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "titulo": "Muzzarella a la piedra",
+    "descripcion": "Salsa de tomate casera, muzzarella fundida, orégano y aceitunas.",
+    "precio": 12000,
+    "imagen": "img/muzza.jpg",
+    "alt": "Pizza de muzzarella a la piedra con aceitunas"
+  },
+  {
+    "id": 2,
+    "titulo": "Napolitana",
+    "descripcion": "Muzzarella, tomate fresco, ajo, provenzal y un toque de oliva.",
+    "precio": 17000,
+    "imagen": "img/napolitana.jpg",
+    "alt": "Pizza napolitana a la piedra con tomate y provenzal"
+  },
+  {
+    "id": 3,
+    "titulo": "Fugazzeta",
+    "descripcion": "Cebolla dorada, abundante muzzarella y orégano sobre masa crocante.",
+    "precio": 17000,
+    "imagen": "img/fugazeta.jpg",
+    "alt": "Pizza fugazzeta a la piedra con cebolla y queso"
+  },
+  {
+    "id": 4,
+    "titulo": "Calabresa",
+    "descripcion": "Longaniza calabresa, muzzarella y un toque de ají molido.",
+    "precio": 17000,
+    "imagen": "img/calabresa.jpg",
+    "alt": "Pizza calabresa a la piedra con longaniza"
+  },
+  {
+    "id": 5,
+    "titulo": "La Súper",
+    "descripcion": "La especial de la casa: muzzarella, jamón, morrones asados y aceitunas.",
+    "precio": 23000,
+    "imagen": "img/gran_pizzarella.jpg",
+    "alt": "Pizza especial de la casa con muzzarella, jamón y morrones"
+  },
+  {
+    "id": 6,
+    "titulo": "Hawaiana",
+    "descripcion": "Muzzarella, jamón y ananá: una combinación dulce y salada que no pasa desapercibida.",
+    "precio": 19000,
+    "imagen": "img/pizza-hawaiana.jpg",
+    "alt": "Pizza hawaiana con jamón y ananá, fotografía de Janine vía Wikimedia Commons"
+  },
+  {
+    "id": 7,
+    "titulo": "Cuatro Quesos",
+    "descripcion": "Muzzarella, queso azul, provolone y parmesano sobre una base crocante.",
+    "precio": 22000,
+    "imagen": "img/pizza-cuatro-quesos.jpg",
+    "alt": "Pizza de cuatro quesos, fotografía de Shreya13jain vía Wikimedia Commons"
+  },
+  {
+    "id": 8,
+    "titulo": "Fugazzeta con Jamón",
+    "descripcion": "Cebolla dorada, muzzarella y jamón sobre nuestra masa fina a la piedra.",
+    "precio": 20000,
+    "imagen": "img/fugazeta_c_jamon.jpg",
+    "alt": "Pizza fugazzeta con jamón a la piedra"
+  }
+]
